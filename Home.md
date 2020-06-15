@@ -5,7 +5,7 @@ In this section it will be shown how to access the BiZirkel Bike-Shop.
 1. Install Tomcat
 
 ### Make sure the required JAR Files are included
-If the JAR Files are not included proceed with following steps:
+If the JAR Files are not included you have to proceed following steps:
 1. Rightclick on Java Projekt
 2. Choose "Build Path"
 3. Next "Configure Build Path"
@@ -14,8 +14,7 @@ You can find the JAR Files in the Project on path "bizirkel\src\jar_files".
 
 ### Select Java version 1.8
 In some cases there where some issues because the Java version of our Project automatically changed to an older version.
-Because some Java features which were used depends on Java version 1.8 please make sure that your selected Java version
-is on version 1.8.
+Because some used Java features are depending on Java version 1.8 please make sure you have selected Java version 1.8.
 You can check and change it by doing the following:
 
 1. Rightclick on Java project
