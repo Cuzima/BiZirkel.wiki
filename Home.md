@@ -1,6 +1,6 @@
 # Welcome to the BiZirkel wiki!
 ## How to get into it
-In this section it will be shown how to access the BiZirkel Bike-Shop.
+In this section it will be shown how to access the BiZirkel Bike-Shop via your localhost.
 ### General Set Up
 1. Install Tomcat
 
@@ -10,7 +10,7 @@ If the JAR Files are not included you have to proceed following steps:
 2. Choose "Build Path"
 3. Next "Configure Build Path"
 4. Now you can select the JAR Files by clicking on "Add External JARs"
-You can find the JAR Files in the Project on path "bizirkel\src\jar_files".
+You can find the JAR Files in the Project on path "bizirkel\src\resources".
 
 ### Select Java version 1.8
 In some cases there where some issues because the Java version of our Project automatically changed to an older version.
